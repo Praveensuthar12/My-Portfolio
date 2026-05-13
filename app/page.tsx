@@ -492,7 +492,6 @@ ${formData.message}`;
   return (
     <div className="pt-16">
       {/* main about section */}
-
       <section
         id="about"
         className="relative min-h-screen flex items-center bg-gradient-to-br from-gray-950 via-gray-900 to-black px-6 lg:px-20"

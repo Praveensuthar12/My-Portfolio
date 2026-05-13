@@ -11,7 +11,7 @@ const navItems = [
   { name: "Experience", href: "#experience" },
   { name: "Education", href: "#education" },
   { name: "Certificates", href: "#certificates" },
-  { name: "projects", href: "#projects" },
+  { name: "Projects", href: "#projects" },
   { name: "Contact", href: "#contact" },
 ];
 
@@ -82,10 +82,11 @@ export default function Navigation() {
                     e.preventDefault();
                     handleLinkClick(item.href);
                   }}
-                  className={`transition-colors duration-200 ${isActive
-                    ? "text-blue-400 border-b-2 border-blue-400"
-                    : "text-gray-300 hover:text-blue-400"
-                    }`}
+                  className={`transition-colors duration-200 ${
+                    isActive
+                      ? "text-blue-400 border-b-2 border-blue-400"
+                      : "text-gray-300 hover:text-blue-400"
+                  }`}
                 >
                   {item.name}
                 </a>
@@ -101,8 +102,6 @@ export default function Navigation() {
           >
             {isOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
-
-
         </div>
 
         {/* Mobile Navigation */}
@@ -119,10 +118,11 @@ export default function Navigation() {
                     e.preventDefault();
                     handleLinkClick(item.href);
                   }}
-                  className={`block transition-colors duration-200 ${isActive
-                    ? "text-blue-400"
-                    : "text-gray-300 hover:text-blue-400"
-                    }`}
+                  className={`block transition-colors duration-200 ${
+                    isActive
+                      ? "text-blue-400"
+                      : "text-gray-300 hover:text-blue-400"
+                  }`}
                 >
                   {item.name}
                 </a>
