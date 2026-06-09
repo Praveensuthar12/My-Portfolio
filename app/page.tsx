@@ -278,6 +278,22 @@ const certificates = [
 
 const projects = [
   {
+    title: "Employee Mangment System",
+    description: [
+      " Fully responsive UI for all screen sizes",
+      " User-friendly job search & application flow",
+      "Job search, filtering, and easy application process",
+      " Recruiter dashboard for posting and managing jobs",
+      " Secure authentication and profile management",
+      " Strengthened skills in problem-solving, system design, and real-world application development.",
+    ],
+    imgpho: "/jobPortal.png",
+    technologies: ["HTML", "CSS", "JavaScript", "React Js", "Tailwind css"],
+    github: "https://github.com/Praveensuthar12/EMS",
+    live: "https://job-portal-mjlv.onrender.com/",
+    featured: false,
+  },
+  {
     title: "Job Portal",
     description: [
       " Fully responsive UI for all screen sizes",
